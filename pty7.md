@@ -1,19 +1,3 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cassino Online: Top Plataformas de Cassino no Brasil</title>
-  <meta name="description" content="Guia com as top plataformas de cassino online no Brasil, cobrindo licenciamento, jogos, pagamentos via PIX, bônus, segurança e jogo responsável." />
-  <style>
-    body { max-width: 800px; margin: 40px auto; padding: 0 16px; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7; color: #222; }
-    h1 { line-height: 1.3; font-size: 1.8em; }
-    h2 { line-height: 1.35; font-size: 1.3em; margin-top: 2em; }
-    a { word-break: break-all; color: #0b5cad; }
-    p { margin: 0.8em 0; }
-  </style>
-</head>
-<body>
 
   <h1>Cassino Online: Top Plataformas de Cassino no Brasil</h1>
 
